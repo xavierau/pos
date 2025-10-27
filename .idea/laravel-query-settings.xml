@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="LaravelQuerySettings">
+    <option name="filterDataSources" value="true" />
+    <option name="filteredDataSources">
+      <set>
+        <option value="24682192-c0b3-4444-a348-9789ed2e6f70&lt;-/lq/-&gt;stocky" />
+      </set>
+    </option>
+  </component>
+</project>
